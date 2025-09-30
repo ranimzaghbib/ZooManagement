@@ -24,5 +24,9 @@ public class ZooManagement {
         } while (nbrCages <= 0);
     System.out.println("zooName :"+zooName+" nbrCages :"+nbrCages);
 
-}
+        Animal lion = new Animal("Simba", "Lion", 5, true);
+        Zoo myZoo = new Zoo("My Zoo", "Tunis", 25);
+        System.out.println(myZoo);
+        System.out.println(lion);
+    }
 }
