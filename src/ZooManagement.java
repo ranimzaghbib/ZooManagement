@@ -25,8 +25,52 @@ public class ZooManagement {
     System.out.println("zooName :"+zooName+" nbrCages :"+nbrCages);
 
         Animal lion = new Animal("Simba", "Lion", 5, true);
-        Zoo myZoo = new Zoo("My Zoo", "Tunis", 25);
+        Animal elephant = new Animal("elph", "Elephant", 4, true);
+        Animal Cat = new Animal("9atousaaa", "Cat", 3, true);
+        Zoo myZoo = new Zoo("My Zoo", "Tunis", 3);
         System.out.println(myZoo);
         System.out.println(lion);
-    }
-}
+        System.out.println(elephant);
+        System.out.println(Cat);
+
+        myZoo.addAnimal(Cat);
+        myZoo.addAnimal(lion);
+        myZoo.addAnimal(elephant);
+
+        System.out.println("\nAnimaux dans le zoo :");
+        myZoo.displayAnimals();
+
+        int indexLion = myZoo.searchAnimal(lion);
+        System.out.println("\nIndice du Lion = " + indexLion);
+
+
+        Animal lion2 = new Animal("lion", "Lionne", 11, true);
+        int indexlion2 = myZoo.searchAnimal(lion2);
+        System.out.println("\nIndice du 2eme Lion = " + indexlion2);
+
+
+    System.out.println("\nAnimaux avant suppression :");
+        myZoo.displayAnimals();
+        myZoo.removeAnimal(Cat);
+        System.out.println("\nAnimaux après suppression :");
+        myZoo.displayAnimals();
+
+        Zoo zoo1 = new Zoo("Zoo de Tunis", "Tunis", 5);
+        System.out.println(zoo1);
+        zoo1.addAnimal(new Animal("Lion3", "Lion", 5, true));
+        zoo1.addAnimal(new Animal("Tigree", "Tigre", 4, true));
+
+
+        Zoo zoo2 = new Zoo("Grand Zoo", "Sousse", 5);
+        System.out.println(zoo2);
+        zoo2.addAnimal(new Animal("Eleph", "Elephant", 8, true));
+        Zoo biggerZoo = Zoo.comparerZoo(zoo1, zoo2);
+        if (biggerZoo != null) {
+            System.out.println("Le zoo avec le plus d’animaux est : " + biggerZoo.name);
+        } else {
+            System.out.println("Les deux zoos ont le même nombre d’animaux.");
+        }
+        Animal giraffe = new Animal("zarafaa", "Giraffe", 6, true);
+        System.out.println("Zoo plein ? " + myZoo.isZooFull());
+        myZoo.addAnimal(giraffe);
+    }}
