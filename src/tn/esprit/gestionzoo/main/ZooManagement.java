@@ -1,5 +1,10 @@
+package tn.esprit.gestionzoo.main;
+
 import java.util.Scanner;
 
+
+import tn.esprit.gestionzoo.entities.Animal;
+import tn.esprit.gestionzoo.entities.Zoo;
 public class ZooManagement {
     public static void main(String[] args){
 
@@ -66,7 +71,7 @@ public class ZooManagement {
         zoo2.addAnimal(new Animal("Eleph", "Elephant", 8, true));
         Zoo biggerZoo = Zoo.comparerZoo(zoo1, zoo2);
         if (biggerZoo != null) {
-            System.out.println("Le zoo avec le plus d’animaux est : " + biggerZoo.name);
+            System.out.println("Le zoo avec le plus d’animaux est : " + biggerZoo.getName());
         } else {
             System.out.println("Les deux zoos ont le même nombre d’animaux.");
         }

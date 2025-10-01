@@ -1,10 +1,12 @@
+package tn.esprit.gestionzoo.entities;
+
 public class Zoo {
 
-    Animal[] animals;
-    String name;
-    String city;
-    int nbrCages;
-    int animalCount;
+    private Animal[] animals;
+    private String name;
+    private String city;
+    private int nbrCages;
+    private int animalCount;
     private static final int max_cages = 25;
 
     public boolean isZooFull(){
@@ -19,7 +21,26 @@ public class Zoo {
         this.city = city;
         this.animalCount = 0;
     }
-
+    public String getName() {
+        return name;
+    }
+    public void setName(String name) {
+        if (name == null || name.trim().isEmpty()) {
+            System.out.println("❌ Le nom du zoo ne doit pas être vide !");
+            this.name = "Zoo_Sans_Nom";
+        } else {
+            this.name = name;
+        }
+    }
+    public String getCity() {
+        return city;
+    }
+    public void setCity(String city) {
+        this.city = city;
+    }
+    public int getAnimalCount() {
+        return animalCount;
+    }
     public void displayZoo() {
         System.out.println("Zoo name: " + name + ", City: " + city + ", Number of cages: " + nbrCages);
     }
