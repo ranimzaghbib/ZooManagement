@@ -1,5 +1,5 @@
 package tn.esprit.gestionzoo.main;
-
+import tn.esprit.gestionzoo.entities.*;
 import java.util.Scanner;
 
 
@@ -7,16 +7,20 @@ import tn.esprit.gestionzoo.entities.Animal;
 import tn.esprit.gestionzoo.entities.Zoo;
 public class ZooManagement {
     public static void main(String[] args){
-
+        Animal a = new Animal();
+        Aquatic aq = new Aquatic();
+        Terrestrial t = new Terrestrial();
+        Dolphin d = new Dolphin();
+        Penguin p = new Penguin();
     int nbrCages = 20;
     String zooName = "my zoo";
-    System.out.println(zooName +"comporte"+nbrCages +"cages");
+    System.out.println(zooName +" comporte "+nbrCages +"cages");
     Scanner input = new Scanner(System.in);
         do {
             System.out.print("Insérez le nom du zoo : ");
             zooName = input.nextLine();
             if (zooName.trim().isEmpty()) {
-                System.out.println("Erreur : le nom du zoo ne doit pas être vide !");
+                System.out.println("le nom du zoo ne doit pas être vide !");
             }
         } while (zooName.trim().isEmpty());
 
@@ -24,7 +28,7 @@ public class ZooManagement {
             System.out.print("Insérez le nombre de cages : ");
             nbrCages = input.nextInt();
             if (nbrCages <= 0) {
-                System.out.println("Erreur : le nombre de cages doit être un entier positif !");
+                System.out.println("le nombre de cages doit être un entier positif !");
             }
         } while (nbrCages <= 0);
     System.out.println("zooName :"+zooName+" nbrCages :"+nbrCages);
@@ -78,4 +82,14 @@ public class ZooManagement {
         Animal giraffe = new Animal("zarafaa", "Giraffe", 6, true);
         System.out.println("Zoo plein ? " + myZoo.isZooFull());
         myZoo.addAnimal(giraffe);
-    }}
+    }
+    Dolphin d = new Dolphin();
+    Penguin p = new Penguin();
+    Animal a2 = new Animal("Mammal", "Generic Animal", 5, true);
+    Aquatic aq2 = new Aquatic("Fish", "Shark", 8, false, "Ocean");
+    Terrestrial t2 = new Terrestrial("Mammal", "Tiger", 6, true, 4);
+    Dolphin d2 = new Dolphin("Mammal", "Dolphin", 10, true, "Sea", 25.5f);
+    Penguin p2 = new Penguin("Bird", "Penguin", 4, false, "Ice", 100.0f);
+
+
+}

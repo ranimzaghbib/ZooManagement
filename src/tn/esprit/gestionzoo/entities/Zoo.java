@@ -10,7 +10,7 @@ public class Zoo {
     private static final int max_cages = 25;
 
     public boolean isZooFull(){
-        return animalCount >= animals.length;
+        return animalCount >= nbrCages;
     }
     public Zoo(String name, String city, int nbrCages) {
         if (nbrCages > max_cages) {
@@ -25,9 +25,9 @@ public class Zoo {
         return name;
     }
     public void setName(String name) {
-        if (name == null || name.trim().isEmpty()) {
-            System.out.println("❌ Le nom du zoo ne doit pas être vide !");
-            this.name = "Zoo_Sans_Nom";
+        if (name.isBlank()) {
+            System.out.println("Le nom du zoo ne doit pas être vide !");
+            this.name = " zoo sans nom";
         } else {
             this.name = name;
         }
@@ -52,7 +52,7 @@ public class Zoo {
 
     public boolean addAnimal(Animal animal) {
         if (animalCount >= nbrCages) {
-            System.out.println("❌ Impossible d'ajouter " + animal.getName() + " : zoo plein !");
+            System.out.println("Impossible d'ajouter " + animal.getName() + " : zoo plein !");
             return false;
         }
 

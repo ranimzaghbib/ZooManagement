@@ -11,6 +11,12 @@ public class Animal {
             this.age = age;
             this.isMammal = isMammal;
         }
+    public Animal() {
+        this.family = "";
+        this.name = "";
+        this.age = 0;
+        this.isMammal = false;
+    }
     public String getFamily() {
             return family;
         }
@@ -44,6 +50,7 @@ public class Animal {
         @Override
         public String toString() {
             return "Animal [family=" + family + ", name=" + name + ", age=" + age + ", isMammal=" + isMammal + "]";
-        }
+
+    }
     }
 
