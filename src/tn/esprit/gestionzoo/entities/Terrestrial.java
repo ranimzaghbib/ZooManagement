@@ -27,4 +27,24 @@ public class Terrestrial extends Animal {
     public String toString() {
         return super.toString() + ", nbrLegs=" + nbrLegs;
     }
+    @Override
+    public void eatMeat(Food meat) {
+        if (meat == Food.MEAT || meat == Food.BOTH) {
+            System.out.println(getName() + " (Terrestre) mange de la viande.");
+        }
+    }
+
+    @Override
+    public void eatPlant(Food plant) {
+        if (plant == Food.PLANT || plant == Food.BOTH) {
+            System.out.println(getName() + " (Terrestre) mange des plantes.");
+        }
+    }
+
+    @Override
+    public void eatPlantAndMeet(Food food) {
+        if (food == Food.BOTH) {
+            System.out.println(getName() + " (Terrestre) mange viande + plantes.");
+        }
+    }
 }
