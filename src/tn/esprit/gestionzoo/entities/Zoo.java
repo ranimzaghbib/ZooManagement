@@ -8,6 +8,8 @@ public class Zoo {
     private int nbrCages;
     private int animalCount;
     private static final int max_cages = 25;
+    private Aquatic[] aquaticAnimals = new Aquatic[10];
+    private int aquaticCount = 0;
 
     public boolean isZooFull(){
         return animalCount >= nbrCages;
@@ -113,5 +115,13 @@ public class Zoo {
             return null;
         }
     }
-
+    public addAquaticAnimal (Aquatic aquatic) {
+        if (aquaticCount < aquaticAnimals.length) {
+            aquaticAnimals[aquaticCount] = aquatic;
+            aquaticCount++;
+            System.out.println(aquatic.getName() + "ajouté au tableau.");
+        } else {
+            System.out.println("The aquatic section is full!");
+        }
+    }
 }

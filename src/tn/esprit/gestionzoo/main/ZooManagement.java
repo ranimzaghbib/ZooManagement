@@ -85,11 +85,18 @@ public class ZooManagement {
     }
     Dolphin d = new Dolphin();
     Penguin p = new Penguin();
-    Animal a2 = new Animal("Mammal", "Generic Animal", 5, true);
+    Animal a2 = new Animal("Mammal", "animal", 5, true);
     Aquatic aq2 = new Aquatic("Fish", "Shark", 8, false, "Ocean");
     Terrestrial t2 = new Terrestrial("Mammal", "Tiger", 6, true, 4);
     Dolphin d2 = new Dolphin("Mammal", "Dolphin", 10, true, "Sea", 25.5f);
     Penguin p2 = new Penguin("Bird", "Penguin", 4, false, "Ice", 100.0f);
+
+    Zoo myZoo2 = new Zoo("Aquatic Zoo", "Tunis", 25);
+    Dolphin d1 = new Dolphin("Dolphin 1", "Dolphin 1", 5, true, "Ocean", 15.5f);
+    Penguin p1 = new Penguin("penguin 1", "penguin 1", 3, false, "Ice", 80.0f);
+
+myZoo.addAquaticAnimal(d1);
+myZoo.addAquaticAnimal(p1);
 
 
 }
